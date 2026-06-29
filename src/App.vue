@@ -14,14 +14,15 @@ import { RouterLink, RouterView } from 'vue-router'
   <RouterView />
 </template>
 
-<style scoped>
+<style>
+@import url("./assets/colors.css");
 
 template {
   width: 100%;
 }
 
 header {
-  background-color: #f5f5f5;
+  background-color: var(--accent);
   width: 100%;
   height: 75px;
 }
