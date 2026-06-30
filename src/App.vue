@@ -6,8 +6,8 @@ import { RouterLink, RouterView } from 'vue-router'
   <header>
 
     <nav>
-      <RouterLink class="nav-link" to="/">Home</RouterLink>
-      <RouterLink class="nav-link" to="/about">About</RouterLink>
+      <RouterLink class="nav-link sixtyfour-font" to="/">Home</RouterLink>
+      <RouterLink class="nav-link sixtyfour-font" to="/about">About</RouterLink>
     </nav>
   </header>
   <div class="palette">
@@ -24,6 +24,8 @@ import { RouterLink, RouterView } from 'vue-router'
 
 <style>
 @import url("./assets/colors.css");
+@import url("./assets/main.css");
+@import url("./assets/fonts.css");
 
 template {
   width: 100%;
@@ -58,6 +60,7 @@ header {
 
   .nav-link {
     margin: 10px;
+    font-size: 25px;
   }
 }
 </style>

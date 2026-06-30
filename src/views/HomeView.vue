@@ -1,5 +1,5 @@
 <template>
   <main>
-    <p>pluh</p>
+    <p>test</p>
   </main>
 </template>
