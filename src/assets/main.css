@@ -1,14 +1,16 @@
 @import url("./colors.css");
+@import url("./fonts.css");
 
 body {
-  min-height: 100vh;
+  height: 100%;
   color: var(--text);
-  background: var(--primary);
+  background: var(--secondary);
   transition:
     color 0.5s,
     background-color 0.5s;
   line-height: 1.6;
-  font-size: 15px;
+  font-size: 25px;
+  font-family: "Roboto", sans-serif;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -18,7 +20,7 @@ body {
 
 #app {
   width: 100vw;
-  min-height: 100vh;
+  height: 100vh;
   margin: 0px;
   padding: 0px;
 }

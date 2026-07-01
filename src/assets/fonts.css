@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single+Ink:wght@100..900&family=Bitcount+Grid+Single:wght@300&family=Bitcount+Ink:wght@100..900&family=Geo&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sixtyfour:SCAN@-30&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single+Ink:wght@100..900&family=Bitcount+Grid+Single:wght@300&family=Bitcount+Ink:wght@100..900&family=Geo&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sixtyfour:SCAN@-10&display=swap');
 
 .roboto-font {
   font-family: "Roboto", sans-serif;
@@ -23,7 +23,7 @@
 
 .geo-font {
   font-family: "Geo", sans-serif;
-  font-weight: 400;
+  font-weight: 800;
   font-style: normal;
 }
 
@@ -33,6 +33,6 @@
   font-weight: 400;
   font-style: normal;
   font-variation-settings:
-    "BLED" 0,
-    "SCAN" -30;
+    "BLED" 50,
+    "SCAN" -10;
 }

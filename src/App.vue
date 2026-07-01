@@ -4,28 +4,35 @@ import { RouterLink, RouterView } from 'vue-router'
 
 <template>
   <header>
-
+    <RouterLink class="title geo-font" to="/">Test Test Test</RouterLink>
     <nav>
       <RouterLink class="nav-link sixtyfour-font" to="/">Home</RouterLink>
       <RouterLink class="nav-link sixtyfour-font" to="/about">About</RouterLink>
+      <RouterLink class="nav-link sixtyfour-font" to="/projects">Projects</RouterLink>
+            <RouterLink class="nav-link sixtyfour-font" to="/test">Test</RouterLink>
     </nav>
   </header>
   <div class="palette">
-    <div class="swatch" style="background:#1A1D22">#1A1D22<br></br>Black Grape<br></br>Primary</div>
-    <div class="swatch" style="background:#0F1115">#0F1115<br></br>Black Steel<br></br>Secondary</div>
-    <div class="swatch" style="background:#3A3F46">#3A3F46<br></br>Charcoal Frost<br></br>Tertiary</div>
-    <div class="swatch" style="background:#B1A342">#B1A342<br></br>Brass<br></br>Highlight</div>
-    <div class="swatch" style="background:#FF8A00">#FF8A00<br></br>Dark Orange<br></br>Accent</div>
-    <div class="swatch" style="background:#0E1B16">#0E1B16<br></br>Aztec<br></br>Accent-Subtle</div>
+    <div class="swatch" style="background: var(--primary)">#1A1D22<br></br>Black Grape<br></br>Primary</div>
+    <div class="swatch" style="background: var(--secondary)">#0F1115<br></br>Black Steel<br></br>Secondary</div>
+    <div class="swatch" style="background: var(--tertiary)">#080c0f<br></br>Space Black<br></br>Tertiary</div>
+    <div class="swatch" style="background: var(--highlight)">#AFA268<br></br>Brushed Brass<br></br>Highlight</div>
+    <div class="swatch" style="background: var(--accent)">#eb7501<br></br>Clementine<br></br>Accent</div>
+    <div class="swatch" style="background: var(--accent-subtle)">#0E1B16<br></br>Aztec<br></br>Accent-Subtle</div>
+    <div class="swatch" style="background: var(--text); color: var(--primary); ">#E6E6E6<br></br>Gray Hint<br></br>Text</div>
   </div>
-
-  <RouterView />
+  <main>
+    <RouterView/>
+  </main>
 </template>
 
 <style>
 @import url("./assets/colors.css");
 @import url("./assets/main.css");
 @import url("./assets/fonts.css");
+</style>
+
+<style scoped>
 
 template {
   width: 100%;
@@ -43,7 +50,6 @@ template {
 }
 
 .palette {
-  height: 100vh;
   right: 0;
   position: absolute;
   padding: 10px;
@@ -57,10 +63,33 @@ header {
   display: inline-flex;
   align-items: center;
   justify-content: flex-end;
+}
 
-  .nav-link {
-    margin: 10px;
-    font-size: 25px;
-  }
+.nav-link {
+  margin: 10px;
+  font-size: 20px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.nav-link:active {
+  transform: scale(0.95);
+}
+
+.title {
+  font-size: 45px;
+  margin-right: auto;
+  margin-left: 10px;
+    text-decoration: none;
+  color: linear-gradient(
+    90deg,
+    var(--text),
+    var(--accent)
+  );
+}
+
+.title:active {
+  transform: scale(0.99);
+  color: var(--text);
 }
 </style>

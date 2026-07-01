@@ -3,11 +3,12 @@
 
     --primary: #1A1D22; /* Black Grape */
     --secondary: #0F1115; /* Black Steel */
-    --tertiary: #3A3F46; /* Charcoal Frost */
+    --tertiary: #3C3F46; /* Space Black */
 
     --text: #E6E6E6; /* Gray Hint */
 
-    --highlight: #B1A342; /* Brass */
-    --accent: #FF8A00; /* Dark Orange */
+    --highlight: #AFA268 ; /* Brushed Brass */
+    --accent: #eb7501; /* Clementine */
+    --accent-dark: #fd952d; /* Clementine */
     --accent-subtle: #0E1B16; /* Aztec */
 }
