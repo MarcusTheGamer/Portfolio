@@ -9,7 +9,7 @@ import { RouterLink, RouterView } from 'vue-router'
       <RouterLink class="nav-link sixtyfour-font" to="/">Home</RouterLink>
       <RouterLink class="nav-link sixtyfour-font" to="/about">About</RouterLink>
       <RouterLink class="nav-link sixtyfour-font" to="/projects">Projects</RouterLink>
-            <RouterLink class="nav-link sixtyfour-font" to="/test">Test</RouterLink>
+      <RouterLink class="nav-link sixtyfour-font" to="/test">Test</RouterLink>
     </nav>
   </header>
   <div class="palette">
@@ -33,9 +33,24 @@ import { RouterLink, RouterView } from 'vue-router'
 </style>
 
 <style scoped>
+header {
+  background-color: var(--accent);
+  width: 100%;
+  height: 75px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+main {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
 
 template {
   width: 100%;
+  height: 100%;
 }
 
 .swatch {
@@ -50,19 +65,11 @@ template {
 }
 
 .palette {
+  top: 75px;
   right: 0;
   position: absolute;
   padding: 10px;
   background: var(--secondary);
-}
-
-header {
-  background-color: var(--accent);
-  width: 100%;
-  height: 75px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: flex-end;
 }
 
 .nav-link {

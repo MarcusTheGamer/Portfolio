@@ -150,6 +150,10 @@ async function LoadCommits() {
 </script>
 
 <style scoped>
+main {
+    height: 100%;
+}
+
 .github-list {
     display: flex;
     flex-direction: column;
@@ -157,6 +161,7 @@ async function LoadCommits() {
     align-items: start;
     background-color: var(--primary);
     width: fit-content;
+    height: 100%;
 }
 
 .flow-line-container {
